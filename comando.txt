@@ -1,0 +1,22 @@
+composer run serve
+> php -S localhost:8000
+[Tue Feb  3 14:16:09 2026] PHP 8.3.30 Development Server (http://localhost:8000) started
+[Tue Feb  3 14:16:09 2026] [::1]:63356 Accepted    
+[Tue Feb  3 14:16:09 2026] [::1]:63356 [200]: GET /
+[Tue Feb  3 14:16:09 2026] [::1]:63356 Closing     
+[Tue Feb  3 14:16:10 2026] [::1]:63357 Accepted
+[Tue Feb  3 14:16:11 2026] [::1]:63357 [200]: GET /
+[Tue Feb  3 14:16:11 2026] [::1]:63357 Closing     
+[Tue Feb  3 14:16:14 2026] [::1]:63360 Accepted
+[Tue Feb  3 14:16:14 2026] PHP Fatal error:  Uncaught Error: Call to undefined method Endroid\QrCode\Builder\Builder::create() in D:\FELIPE ETEC\Materia\PHP\projetoCli\index.php:24
+Stack trace:
+#0 {main}
+  thrown in D:\FELIPE ETEC\Materia\PHP\projetoCli\index.php on line 24
+[Tue Feb  3 14:16:14 2026] [::1]:63360 [500]: POST / - Uncaught 
+Error: Call to undefined method Endroid\QrCode\Builder\Builder::create() in D:\FELIPE ETEC\Materia\PHP\projetoCli\index.php:24  
+Stack trace:
+#0 {main}
+  thrown in D:\FELIPE ETEC\Materia\PHP\projetoCli\index.php on line 24
+[Tue Feb  3 14:16:14 2026] [::1]:63360 Closing
+
+esse erro está acontecendo porque o método create() não existe na classe Endroid\QrCode\Builder\Builder. Verifique a documentação da biblioteca Endroid QR Code para garantir que você está utilizando os métodos corretos para criar um código QR. Pode ser necessário usar outro método ou instanciar a classe de maneira diferente

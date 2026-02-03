@@ -1,0 +1,12 @@
+# Arquivo de senhas e variáveis de ambiente local. NUNCA comite este arquivo.
+.env
+
+# Dependências do Composer
+/vendor/
+
+# Arquivo de lock do Composer
+composer.lock
+
+# Logs e arquivos temporários
+*.log
+/tmp
